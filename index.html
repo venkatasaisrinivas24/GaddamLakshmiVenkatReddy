@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaddam Laxmi Venkat Reddy | Surangal Ward No. 13</title>
+    
+    <!-- Google Fonts (English & Telugu) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;800&family=Poppins:wght@300;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            /* Campaign Colors */
+            --primary: #e63946; /* Apple Red */
+            --secondary: #2d6a4f; /* Dark Green */
+            --accent: #1d3557; /* Navy Blue */
+            --light: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            overflow-x: hidden;
+            background-color: #fff;
+        }
+
+        .telugu-font {
+            font-family: 'Noto Sans Telugu', sans-serif;
+        }
+
+        /* --- Navbar --- */
+        .navbar {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+        .navbar-brand {
+            font-weight: 800;
+            color: var(--secondary) !important;
+        }
+        .nav-link {
+            font-weight: 600;
+            color: #333 !important;
+        }
+        .nav-link:hover {
+            color: var(--primary) !important;
+        }
+        .btn-donate {
+            background-color: var(--primary);
+            color: white !important;
+            border-radius: 50px;
+            padding: 8px 25px;
+            font-weight: bold;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.8)), url('https://images.unsplash.com/photo-1590059391033-d9337579126d?q=80&w=1600&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            padding: 140px 0 100px;
+            border-bottom: 5px solid var(--primary);
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--accent);
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: var(--secondary);
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        /* --- Apple Symbol Badge --- */
+        .symbol-card {
+            background: white;
+            border: 4px solid var(--primary);
+            border-radius: 20px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(230, 57, 70, 0.2);
+            display: inline-block;
+            margin-top: 20px;
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .symbol-icon {
+            font-size: 4rem;
+            color: #e63946;
+            filter: drop-shadow(2px 2px 2px rgba(0,0,0,0.1));
+        }
+
+        /* --- Image Styling --- */
+        .candidate-img-frame img {
+            border-radius: 30px;
+            box-shadow: 25px 25px 0px rgba(45, 106, 79, 0.1);
+            border: 8px solid white;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+        
+        .feature-box {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: 0.3s;
+            height: 100%;
+            border-top: 5px solid var(--secondary);
+        }
+        .feature-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            padding: 60px 0 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fa-solid fa-apple-whole text-danger me-2"></i> G.L.V REDDY
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#vision">Mission</a></li>
+                    <li class="nav-item"><a class="nav-link btn-donate ms-lg-3" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7" data-aos="fade-right">
+                    <span class="badge bg-danger mb-3 px-3 py-2 fs-6">వార్డు నెం.13 అభ్యర్థి</span>
+                    <h1 class="hero-title telugu-font mb-2">గడ్డం లక్ష్మీ వెంకట్ రెడ్డి</h1>
+                    <h4 class="text-muted mb-4">ప్రజా ప్రతినిధి | సామాజిక సేవకుడు | సమాజ నాయకుడు</h4>
+                    
+                    <p class="hero-subtitle telugu-font text-dark">
+                        "సురంగల్ గ్రామం, వార్డు నెం.13, మొయినాబాద్ మునిసిపాలిటీ ప్రజల సేవకే అంకితం."
+                    </p>
+                    
+                    <div class="d-flex align-items-center gap-4 flex-wrap mt-4">
+                        <div class="symbol-card">
+                            <i class="fa-solid fa-apple-whole symbol-icon"></i>
+                            <h5 class="mt-2 mb-0 fw-bold text-dark">APPLE (ఆపిల్)</h5>
+                            <p class="text-danger fw-bold mb-0">మన గుర్తు: ఆపిల్</p>
+                        </div>
+                        <div class="mt-2">
+                            <h3 class="fw-bold text-success mb-1 telugu-font">నిజాయితీ - పారదర్శకత</h3>
+                            <p class="text-muted mb-0">Honesty, Transparency & Welfare</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center mt-5 mt-lg-0" data-aos="zoom-in">
+                    <div class="candidate-img-frame">
+                        <!-- Image from images folder -->
+                        <img src="images/258.jpeg" onerror="this.src='https://via.placeholder.com/450x550?text=G.L.V.+Reddy+Photo'" alt="Gaddam Laxmi Venkat Reddy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-4 mb-lg-0" data-aos="fade-up">
+                    <div class="bg-light p-4 rounded-4 border-start border-5 border-danger">
+                        <h2 class="telugu-font fw-bold text-danger mb-3">మా సంకల్పం</h2>
+                        <ul class="list-unstyled telugu-font fs-5 lh-lg">
+                            <li><i class="fas fa-check-circle text-success me-2"></i> అభివృద్ధితో పాటు నిజాయితీ</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i> ప్రజల సంక్షేమం</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i> పారదర్శక నాయకత్వం</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i> సమాన అవకాశాలు</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i> బలమైన సమాజం</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-7 ps-lg-5" data-aos="fade-up" data-aos-delay="200">
+                    <h5 class="text-primary fw-bold text-uppercase">About the Candidate</h5>
+                    <h2 class="telugu-font fw-bold mb-4">గడ్డం లక్ష్మీ వెంకట్ రెడ్డి గారి గురించి</h2>
+                    <p class="lead telugu-font">గడ్డం లక్ష్మీ వెంకట్ రెడ్డి ఒక అంకితభావం గల ప్రజా ప్రతినిధి మరియు సామాజిక సేవకుడు.</p>
+                    <p class="telugu-font text-muted">
+                        సురంగల్ గ్రామంలో జన్మించి పెరిగిన ఆయన, ప్రజల సమస్యలను దగ్గరగా తెలుసుకొని పరిష్కారం కోసం కృషి చేస్తున్నారు. 
+                        నిజాయితీ, బాధ్యత, ప్రజలకు అందుబాటులో ఉండడమే ఆయన నాయకత్వానికి పునాది.
+                    </p>
+                    <div class="row g-3 mt-3">
+                        <div class="col-md-6">
+                            <div class="p-3 border rounded">
+                                <h6 class="fw-bold">Birthplace</h6>
+                                <p class="mb-0 text-muted">Surangal Village</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 border rounded">
+                                <h6 class="fw-bold">Area</h6>
+                                <p class="mb-0 text-muted">Ward No. 13, Moinabad</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission/Vision Section -->
+    <section id="vision" class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h5 class="text-danger fw-bold">OUR MISSION</h5>
+                <h2 class="telugu-font fw-bold">మా లక్ష్యం & అభివృద్ధి మార్గం</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-box">
+                        <i class="fas fa-road fa-3x text-danger mb-4"></i>
+                        <h4 class="telugu-font">మౌలిక సదుపాయాలు</h4>
+                        <p class="text-muted">రోడ్లు, డ్రైనేజ్ మరియు పారిశుధ్య అభివృద్ధికి మొదటి ప్రాధాన్యత.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-box">
+                        <i class="fas fa-user-graduate fa-3x text-danger mb-4"></i>
+                        <h4 class="telugu-font">విద్య & యువత</h4>
+                        <p class="text-muted">విద్యార్థులు మరియు యువతకు ఉపాధి ప్రోత్సాహం మరియు శిక్షణ.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-box">
+                        <i class="fas fa-hand-holding-heart fa-3x text-danger mb-4"></i>
+                        <h4 class="telugu-font">మహిళా సాధికారత</h4>
+                        <p class="text-muted">మహిళా సంక్షేమం మరియు స్వయం ఉపాధి పథకాల అమలు.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5 bg-danger text-white text-center">
+        <div class="container">
+            <h2 class="telugu-font fw-bold mb-3">మన గ్రామ భవిష్యత్తును కలిసి నిర్మిద్దాం!</h2>
+            <p class="fs-4 mb-4">Vote for <span class="badge bg-white text-danger">APPLE (ఆపిల్)</span> Symbol</p>
+            <div class="display-6 telugu-font">ఆపిల్ గుర్తుకే మీ అమూల్యమైన ఓటు!</div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-5 mb-4">
+                    <h4 class="text-danger mb-4 fw-bold">G.L.V. REDDY</h4>
+                    <p class="telugu-font text-light">మీ సూచనలు, సమస్యలు, సహాయం కోసం మమ్మల్ని సంప్రదించండి. మేము ఎల్లప్పుడూ మీ సేవలో ఉంటాము.</p>
+                    <div class="mt-4">
+                        <a href="#" class="btn btn-outline-light me-2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="btn btn-outline-light me-2"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="btn btn-outline-light"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-4">Contact Details</h5>
+                    <p><i class="fas fa-map-marker-alt text-danger me-2"></i> సురంగల్ గ్రామం, వార్డు నెం.13, మొయినాబాద్</p>
+                    <p><i class="fas fa-phone-alt text-danger me-2"></i> +91 91218 91658</p>
+                    <p><i class="fas fa-envelope text-danger me-2"></i> GaddamLakshmiVenkatReddy@gmail.com</p>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="mb-4">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-white-50 text-decoration-none">Home</a></li>
+                        <li><a href="#about" class="text-white-50 text-decoration-none">About Us</a></li>
+                        <li><a href="#vision" class="text-white-50 text-decoration-none">Our Vision</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4 opacity-25">
+            <div class="text-center text-white-50 small">
+                © 2024 Gaddam Laxmi Venkat Reddy Campaign. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap & Animation Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+</body>
+</html>
